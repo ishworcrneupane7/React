@@ -26,7 +26,7 @@ const Form = () => {
         const input = "2010-10-16"
         const inputYear = new Date(datofBirth).getFullYear()
         if((date - inputYear)<18){
-            alert("nabalik")
+            alert("underage")
         }
         console.log(date)
         console.log(inputYear)
